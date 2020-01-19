@@ -13,6 +13,7 @@
 * final static int MINUS_INFINITE = Integer.MIN_VALUE - a variable that is a substitute for minus infinity.  
   
 * final static double EPSILON = 0.0001 - checks algebraic expressions within the epsilon range.  
+**Constructor**  
 
 * public MyGameGUI() - initiate the game.  
 
