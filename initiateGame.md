@@ -10,6 +10,8 @@
 **Constructor**  
 
 * public InitiateGame(String graph) - initializes the graph from the json file.  
+  
+**Method**  
 
 * public void initGraphFromJSON(String s) - initializes the graph from the json file.  
 
