@@ -16,7 +16,7 @@
 
 * public MyGameGUI() - initiate the game.  
 
-public void startGameAuto(int scenario_num) - starts auto game according to the chosen scenario.  
+* public void startGameAuto(int scenario_num) - starts auto game according to the chosen scenario.  
 
 * public void startGameManual(int scenario_num) - starts auto game according to the chosen scenario.  
 
