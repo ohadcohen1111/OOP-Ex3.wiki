@@ -6,6 +6,8 @@
 * private ArrayList<Robot> Robots = new ArrayList<Robot>() - list of the robots.  
 
 * final double EPSILON = 0.0001 - checks algebraic expressions within the epsilon range.  
+  
+**Constructor**  
 
 * public InitiateGame(String graph) - initializes the graph from the json file.  
 
