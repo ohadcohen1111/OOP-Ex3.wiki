@@ -11,7 +11,7 @@
 
 * public InitiateGame(String graph) - initializes the graph from the json file.  
   
-**Method**  
+**Methods**  
 
 * public void initGraphFromJSON(String s) - initializes the graph from the json file.  
 
