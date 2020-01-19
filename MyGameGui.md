@@ -12,11 +12,13 @@
 
 * final static int MINUS_INFINITE = Integer.MIN_VALUE - a variable that is a substitute for minus infinity.  
   
-* final static double EPSILON = 0.0001 - checks algebraic expressions within the epsilon range.  
+* final static double EPSILON = 0.0001 - checks algebraic expressions within the epsilon range.   
+   
 **Constructor**  
 
 * public MyGameGUI() - initiate the game.  
-
+  
+**Methods** 
 * public void startGameAuto(int scenario_num) - starts auto game according to the chosen scenario.  
 
 * public void startGameManual(int scenario_num) - starts auto game according to the chosen scenario.  
