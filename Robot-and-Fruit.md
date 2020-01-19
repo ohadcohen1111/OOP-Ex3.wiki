@@ -1,8 +1,8 @@
-## ****Robots****
+## ****Robot****
 
 **Object variables:**  
 * private int id - the number of the Robot.  
-*private double value - the value of the Robot.    
+* private double value - the value of the Robot.    
 * private int src- the vertex that the robot place.  
 * private int dest - the vertex that the Robot move to.  
 * private double speed - the speed of the Robot.  
