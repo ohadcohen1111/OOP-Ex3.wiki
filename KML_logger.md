@@ -1,4 +1,4 @@
-## **KML_Logger**
+
 This class allows to export the graph,Robots and Fruits to a KML file.  
 
 **Object variables:**  
