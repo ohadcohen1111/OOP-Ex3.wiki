@@ -31,7 +31,7 @@
 
 * public void updateFruits() - update the fruits while the game is running.  
 
-* private void moveRobot(game_service game, graph graph) - moving the robots in the auto game in the optimal way we could.  
+* private void moveRobot(game_service game, graph graph) - moving the robots in the auto game in the shortest way (use the functions shortestPath and shortestPathDist) 
 
 * public void DrawGraph() - draw the graph.  
 
@@ -39,13 +39,13 @@
 
 * private void DrawRobot() - draw the robots.  
 
-* public void drawGradeTime() - displays game time and scoring.  
+* public void drawGradeTime() - displays game time , score, level and moves.  
 
 * public ArrayList<Robot> robot() - return the list of the robots.  
 
 * public ArrayList<Fruit> fruit() - return the list of the fruits.  
 
-* public void runAuto() - run while auto game is running.  
+* public void runAuto() - run while auto game is running , uptade robots and fruit.  
 
 * public void runManual() - run while manual game is running.  
 
