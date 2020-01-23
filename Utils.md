@@ -16,9 +16,9 @@
 
 * public static edge_data matchFruitToEdge(graph g, Fruit fruit) - return the edge on which the fruit is.  
 
-* public static edge_data closestFruit(ArrayList<Fruit> fruit, graph g, Graph_Algo ga, int robotSrc) - finding the fruit closest to the robot.  
+* public static edge_data closestFruit(ArrayList<Fruit> fruit, graph g, Graph_Algo ga, int robotSrc) - finding the fruit with the shortest way to the robot .  
 
-* public static edge_data maxFruitValue(ArrayList<Robot> robot, ArrayList<Fruit> fruit, graph g) - return the fruit with the greatest value and return the edge of this fruit.  
+* public static edge_data maxFruitValue(ArrayList<Robot> robot, ArrayList<Fruit> fruit, graph g) - find the fruit with the greatest value and return the edge of this fruit.  
 
 * public static int getRobotId(graph g, ArrayList<Robot> robot, Point3D pressed) - return the id of the robot adjacent to the clicked vertex.  
 
