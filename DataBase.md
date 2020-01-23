@@ -11,7 +11,8 @@
 
 * private static Connection connection = null - create connection with the server.  
 
-* private static HashMap<Integer, Integer> scoreCompOthers = new HashMap<Integer, Integer>();
+* private static HashMap<Integer, Integer> scoreCompOthers = new HashMap<Integer, Integer>() - the top results of others.  
+
 * private static String[] allScoresPerLevel = new String[10] - then best 10 scores per specific level.  
 * private static int[] scores = { 125, 436, 0, 713, 0, 570, 0, 0, 0, 480, 0, 1050, 0, 310, 0, 0, 235, 0, 0, 250, 200,
 			0, 0, 1000 } - the result that needs to be achieved to go through a level.  
