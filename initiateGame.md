@@ -19,11 +19,11 @@
 
 * public void initRobotFromJSON(String s) - initializes the robots from the json file.  
 
-* public void placeRobot(ArrayList<Robot> robot, ArrayList<Fruit> fruit, game_service game) - position the robot in the optimal place.  
+* public void placeRobot(ArrayList<Robot> robot, ArrayList<Fruit> fruit, game_service game) - position the robot next the fruit with max value.
 
 * public void initRobot(ArrayList<Robot> robot, int numOfRobots) - add robots to the list.  
 
-* public String typeOfFruit(Fruit f) - returns the type of fruit - return the type of fruit.  
+* public String typeOfFruit(Fruit f) - returns the type of fruit apple/banana.  
 
 * public ArrayList<Fruit> Fruits() - return the fruits list.  
 
